@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:islami_projjject/common/app_theme.dart';
+import 'screens/home_screen.dart';
+
+
 
 void main() {
   runApp(const MyApp());
@@ -11,8 +15,14 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-
-      home: Scaffold(),
+      debugShowCheckedModeBanner: false,
+      initialRoute: 'home',
+      routes: {
+        'home':(contrxt)=>HomeScreen(),
+      },
+      darkTheme: AppTheme.darkTheme,
+      themeMode: ThemeMode.dark,
+      //home:HomeScreen(),
     );
 
 
